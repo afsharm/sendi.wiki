@@ -11,4 +11,4 @@ http://cwbuecheler.com/web/tutorials/2013/node-express-mongo/
 http://mongoosejs.com/docs/connections.html
 
 local command for setting up mongo (Windows)
-"c:\Program Files\MongoDB\Server\3.2\bin\mongod.exe" --dbpath c:\users\userxyz\sapi\data\
+"c:\Program Files\MongoDB\Server\3.2\bin\mongod.exe" --dbpath c:\users\userxyz\sendi\data\
