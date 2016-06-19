@@ -1,1 +1,3 @@
-Welcome to the sendi wiki!
+Good guide for setting up a simple REST skeleton:
+
+https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4
